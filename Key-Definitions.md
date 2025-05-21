@@ -1,5 +1,3 @@
-# Key Definitions
-
 A solid grasp of the following terminology is essential for navigating the complexities of PCIe device emulation and custom firmware development. These terms will be used extensively throughout the guide.
 
 * **DMA (Direct Memory Access)**:
